@@ -117,6 +117,22 @@ ITEMS = [
          price="250,000원부터", url="https://kmong.com/gig/884798",
          points=["월 단위 기획 · 작성 · 발행", "블로그 · 인스타 동시 운영", "리포트 제공"],
          desc="매일 올려야 하는 계정을 한 달 단위로 맡기는 구성이에요."),
+    dict(cat="service", plat="크몽", title="캐릭터 QR코드 맞춤 명함 디자인",
+         price="19,000원부터", badge="NEW", url="https://kmong.com/gig/897643",
+         points=["캐릭터 · QR 양면 명함", "업종별 샘플 3종", "3 · 5 · 7일 작업"],
+         desc="내 분위기를 닮은 캐릭터와 예약 링크 QR을 한 장에 담아 드려요."),
+    dict(cat="service", plat="크몽", title="감성 모바일 청첩장 · 웨딩 4컷툰 제작",
+         price="39,000원부터", badge="NEW", url="https://kmong.com/gig/897579",
+         points=["모바일 청첩장 + 웨딩 4컷툰", "링크 · QR로 바로 공유", "5 · 5 · 7일 작업"],
+         desc="두 사람의 이야기를 담은 청첩장을 링크 한 줄로 보내세요."),
+    dict(cat="service", plat="크몽", title="브랜드 제품 홍보 4컷 인스타툰",
+         price="15,000원부터", badge="NEW", url="https://kmong.com/gig/896690",
+         points=["제품 홍보 4컷 만화", "인스타 · 스레드 규격", "2 · 3 · 4일 작업"],
+         desc="제품 설명을 4컷 만화로 바꿔 끝까지 보게 만들어요."),
+    dict(cat="service", plat="크몽", title="인스타 · 스레드 카드뉴스 기획 · 디자인",
+         price="15,000원부터", badge="NEW", url="https://kmong.com/gig/896636",
+         points=["카드뉴스 5~10장", "기획 · 카피 포함", "2 · 3 · 4일 작업"],
+         desc="알리고 싶은 내용을 한 장씩 넘기는 카드뉴스로 만들어 드려요."),
 ]
 
 GOODS = dict(
