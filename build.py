@@ -47,7 +47,7 @@ ITEMS = [
          desc="엑셀에 적기만 하면 합계와 세금이 따라오는 양식이에요."),
     dict(cat="office", plat="크몽", title="노션 체험단 트래커 + 엑셀 정산 + 프롬프트 50선",
          price="29,000원", badge="세트", url="https://kmong.com/gig/885073",
-         points=["노션 트래커 + 엑셀 정산 + 프롬프트 50선", "하나씩 사는 것보다 8,000원 저렴", "세팅 가이드 포함"],
+         points=["노션 트래커 + 엑셀 정산 + 프롬프트 50선", "하나씩 사면 39,000원 · 세트는 29,000원", "세팅 가이드 포함"],
          desc="관리 · 정산 · 글쓰기까지 한 번에 필요한 사람을 위한 묶음이에요."),
     dict(cat="ebook", plat="크몽", title="AI 글쓰기 프롬프트 50선 (블로그 · 인스타 · 숏폼)",
          price="12,000원", url="https://kmong.com/gig/885064",
@@ -356,6 +356,12 @@ h1 {{
   box-shadow: 0 8px 18px -12px rgba(59,33,54,.9);
 }}
 .deal-go:hover {{ background: #50304a; }}
+@media (max-width: 560px) {{
+  .deal {{ flex-direction: column; align-items: stretch; gap: 12px; }}
+  .deal-price {{ display: flex; align-items: baseline; justify-content: space-between; text-align: left; }}
+  .deal-price .was {{ order: 2; }}
+  .deal-go {{ justify-content: center; padding: 12px 16px; }}
+}}
 @media (prefers-color-scheme: dark) {{ .deal-go {{ color: #20131c; }} .deal-go:hover {{ background: #f6ece2; }} }}
 
 /* toolbar */
@@ -377,7 +383,7 @@ h1 {{
   font-family: var(--body); font-size: 14.5px; color: var(--ink);
 }}
 .search input::placeholder {{ color: var(--plum-soft); }}
-.count {{ flex: none; font-size: 11.5px; color: var(--plum-soft); white-space: nowrap; }}
+.count {{ flex: none; font-size: 11.5px; color: var(--plum-soft); white-space: nowrap; padding-right: 2px; }}
 .count b {{ color: var(--plum); }}
 .tabs {{
   display: flex; gap: 8px; margin-top: 10px;
