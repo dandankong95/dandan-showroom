@@ -218,6 +218,7 @@ HTML = f"""<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
+<script>addEventListener('error',function(e){{document.documentElement.setAttribute('data-jserr',(e.message||'?')+' @'+e.lineno);}});</script>
 <style>
 :root {{
   --cream: #fbf3e8;
@@ -622,6 +623,7 @@ footer .mark {{ color: var(--gold); }}
 
 <script>
 (function () {{
+  document.documentElement.setAttribute('data-js', 'on');
   var grid = document.getElementById('grid');
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
