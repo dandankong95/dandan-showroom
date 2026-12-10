@@ -136,12 +136,12 @@ ITEMS = [
 ]
 
 GOODS = dict(
-    title="마플샵 · 단단콩의취향공방",
+    title="마플샵 · LUNEMOA 루네모아",
     sub="폰케이스 · 후드티 · 모찌 굿즈 24종",
     points=["스타리 나이트 젤리 19,900원",
             "버터 크림 리본 범퍼 22,900원",
             "빈티지 플라워 유광 범퍼 22,900원"],
-    url="https://marpple.shop/kr/dandankong_shop",
+    url="https://marpple.shop/kr/lunemoa",
 )
 
 LINKS = [
@@ -632,7 +632,7 @@ footer .mark {{ color: var(--gold); }}
     </section>
     <section>
       <h3>파는 곳</h3>
-      스마트스토어 <b>아틀리에 달빛</b> · 크몽 <b>단단콩</b> · 래피드 <b>단단콩의 취향기록</b> · 마플샵 <b>단단콩의취향공방</b> — 모두 단단콩이 직접 만들고 파는 상품이에요.
+      스마트스토어 <b>아틀리에 달빛</b> · 크몽 <b>단단콩</b> · 래피드 <b>단단콩의 취향기록</b> · 마플샵 <b>LUNEMOA 루네모아</b> — 모두 단단콩이 직접 만들고 파는 상품이에요.
     </section>
     <section>
       <h3>개인정보</h3>
